@@ -2,6 +2,15 @@
 
 Bumpa take-home: React Native bookstore app with a local mock API (no backend).
 
+## Preview
+
+<p>
+  <img src="docs/screenshots/home.jpg" alt="Home" width="220" />
+  <img src="docs/screenshots/category.jpg" alt="Category" width="220" />
+  <img src="docs/screenshots/book-details.jpg" alt="Book details" width="220" />
+  <img src="docs/screenshots/cart.jpg" alt="Cart" width="220" />
+</p>
+
 ## Features
 
 - **Browse** — Home rails (promo, top of week, vendors, authors) and Category with filters, search, and pagination
@@ -34,6 +43,7 @@ src/
   theme/          colors, fonts, layout
   types/ utils/
 __tests__/
+docs/screenshots/ app previews
 ```
 
 Screens stay under ~150 lines; hooks/components do the heavy lifting.
