@@ -11,6 +11,14 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		67423BC62BD14827BF3009ED /* OpenSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BECD5DEFF2034C969D5A8928 /* OpenSans-Bold.ttf */; };
+		575E16D39CEA4DAF9F236D06 /* OpenSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FCDC934E043A4B5CA4B3A299 /* OpenSans-Medium.ttf */; };
+		B2A1DA0ED34A4FB0A789AE36 /* OpenSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C0897BD1B4024C47A502287A /* OpenSans-Regular.ttf */; };
+		E6283D42F5774BB180A0BD87 /* OpenSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4163C3ACFFED40459A479B1B /* OpenSans-SemiBold.ttf */; };
+		67A744AFD46E4F7F9BF532FE /* NunitoSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0C6B7F4CA0F2498DB3165780 /* NunitoSans-Bold.ttf */; };
+		CBC0F6A13FDB443A943771C4 /* NunitoSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 72B6A049BCBB4182A29DCA1B /* NunitoSans-Medium.ttf */; };
+		25095F1A19074B3C840DD717 /* NunitoSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 48778B99B4634C28998828F7 /* NunitoSans-Regular.ttf */; };
+		5A59C2CE5C9A4267ACE0DB78 /* NunitoSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D9B7AA048F1F4C15BD1F6880 /* NunitoSans-SemiBold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +32,14 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = bumpaBooksApp/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = bumpaBooksApp/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		BECD5DEFF2034C969D5A8928 /* OpenSans-Bold.ttf */ = {isa = PBXFileReference; name = "OpenSans-Bold.ttf"; path = "../src/assets/fonts/OpenSans-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FCDC934E043A4B5CA4B3A299 /* OpenSans-Medium.ttf */ = {isa = PBXFileReference; name = "OpenSans-Medium.ttf"; path = "../src/assets/fonts/OpenSans-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C0897BD1B4024C47A502287A /* OpenSans-Regular.ttf */ = {isa = PBXFileReference; name = "OpenSans-Regular.ttf"; path = "../src/assets/fonts/OpenSans-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4163C3ACFFED40459A479B1B /* OpenSans-SemiBold.ttf */ = {isa = PBXFileReference; name = "OpenSans-SemiBold.ttf"; path = "../src/assets/fonts/OpenSans-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0C6B7F4CA0F2498DB3165780 /* NunitoSans-Bold.ttf */ = {isa = PBXFileReference; name = "NunitoSans-Bold.ttf"; path = "../src/assets/fonts/NunitoSans-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		72B6A049BCBB4182A29DCA1B /* NunitoSans-Medium.ttf */ = {isa = PBXFileReference; name = "NunitoSans-Medium.ttf"; path = "../src/assets/fonts/NunitoSans-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		48778B99B4634C28998828F7 /* NunitoSans-Regular.ttf */ = {isa = PBXFileReference; name = "NunitoSans-Regular.ttf"; path = "../src/assets/fonts/NunitoSans-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D9B7AA048F1F4C15BD1F6880 /* NunitoSans-SemiBold.ttf */ = {isa = PBXFileReference; name = "NunitoSans-SemiBold.ttf"; path = "../src/assets/fonts/NunitoSans-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +90,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				1EE96ACC9DBC428E8FCF7459 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +113,22 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		1EE96ACC9DBC428E8FCF7459 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				BECD5DEFF2034C969D5A8928 /* OpenSans-Bold.ttf */,
+				FCDC934E043A4B5CA4B3A299 /* OpenSans-Medium.ttf */,
+				C0897BD1B4024C47A502287A /* OpenSans-Regular.ttf */,
+				4163C3ACFFED40459A479B1B /* OpenSans-SemiBold.ttf */,
+				0C6B7F4CA0F2498DB3165780 /* NunitoSans-Bold.ttf */,
+				72B6A049BCBB4182A29DCA1B /* NunitoSans-Medium.ttf */,
+				48778B99B4634C28998828F7 /* NunitoSans-Regular.ttf */,
+				D9B7AA048F1F4C15BD1F6880 /* NunitoSans-SemiBold.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +192,14 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				67423BC62BD14827BF3009ED /* OpenSans-Bold.ttf in Resources */,
+				575E16D39CEA4DAF9F236D06 /* OpenSans-Medium.ttf in Resources */,
+				B2A1DA0ED34A4FB0A789AE36 /* OpenSans-Regular.ttf in Resources */,
+				E6283D42F5774BB180A0BD87 /* OpenSans-SemiBold.ttf in Resources */,
+				67A744AFD46E4F7F9BF532FE /* NunitoSans-Bold.ttf in Resources */,
+				CBC0F6A13FDB443A943771C4 /* NunitoSans-Medium.ttf in Resources */,
+				25095F1A19074B3C840DD717 /* NunitoSans-Regular.ttf in Resources */,
+				5A59C2CE5C9A4267ACE0DB78 /* NunitoSans-SemiBold.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
