@@ -8,7 +8,6 @@ Bumpa take-home: React Native bookstore app with a local mock API (no backend).
   <img src="docs/screenshots/home.jpg" alt="Home" width="220" />
   <img src="docs/screenshots/category.jpg" alt="Category" width="220" />
   <img src="docs/screenshots/book-details.jpg" alt="Book details" width="220" />
-  <img src="docs/screenshots/cart.jpg" alt="Cart" width="220" />
 </p>
 
 ## Features
